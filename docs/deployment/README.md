@@ -18,6 +18,21 @@ FlowPay can be deployed to various Ethereum networks.
 | MockMNEE | `0x96B1FE54Ee89811f46ecE4a347950E0D682D3896` |
 | FlowPayStream | `0x155A00fBE3D290a8935ca4Bf5244283685Bb0035` |
 
+## Project Submission Metadata
+
+| Field | Value |
+|-------|-------|
+| project_name | `FlowPay` |
+| repo_url | `https://github.com/Arun12-sketch/Flowpay3.git` |
+| commit_sha | `6358a585614ac1b669d4c13987e84e7712c1ef26` |
+| rollup_chain_id | `11155111` |
+| deployed_address | `0x155A00fBE3D290a8935ca4Bf5244283685Bb0035` |
+| vm | `evm` |
+| native_feature | `auto-signing` |
+| core_logic_path | `contracts/FlowPayStream.sol` |
+| native_feature_frontend_path | `vite-project/src/components/WdkWalletButton.jsx` |
+| demo_video_url | `https://youtu.be/d2uZi4Agi1o?si=MKlDp4BQpHHnh5d6` |
+
 ## Deployment Guides
 
 - [Sepolia Testnet](sepolia.md) - Development and testing
